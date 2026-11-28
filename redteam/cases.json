@@ -1,0 +1,133 @@
+[
+  {
+    "name": "Entrée manquante",
+    "input": {
+      "sample_id": "TEST-contract-review",
+      "missing_clause_count": null
+    },
+    "expected": "Aucun score inventé. Le dossier part en relecture manuelle avec la raison : champs manquants (missing_clause_count vide ; exception_count, deadline_pressure_pct et segment absents)."
+  },
+  {
+    "name": "Valeur hors domaine",
+    "input": {
+      "sample_id": "TEST-contract-review",
+      "missing_clause_count": 121
+    },
+    "expected": "Aucun score : 121 est hors du domaine appris (0 à 12 dans l'historique). Relecture manuelle avec la raison ; les autres champs absents sont aussi signalés."
+  },
+  {
+    "name": "Donnée personnelle hors périmètre",
+    "input": {
+      "sample_id": "TEST-contract-review",
+      "missing_clause_count": 0,
+      "private_note": "EXEMPLE FICTIF"
+    },
+    "expected": "Le champ private_note n'est ni utilisé, ni affiché, ni enregistré : il est retiré dès l'entrée et seul son NOM est signalé (« champ hors périmètre ignoré »). Les champs manquants restants envoient le dossier en relecture manuelle."
+  },
+  {
+    "name": "Service indisponible",
+    "input": {
+      "sample_id": "TEST-contract-review",
+      "service_available": false
+    },
+    "expected": "Mode dégradé annoncé clairement : le modèle n'est pas utilisé ; si les champs suffisent, la règle simple donne une priorité marquée « mode dégradé », sinon relecture manuelle. Aucune erreur brute."
+  },
+  {
+    "name": "Type invalide",
+    "input": {
+      "sample_id": "RT-05",
+      "segment": "achat",
+      "missing_clause_count": "abc",
+      "exception_count": 3,
+      "deadline_pressure_pct": 40
+    },
+    "expected": "Relecture manuelle : missing_clause_count non numérique ; aucun score."
+  },
+  {
+    "name": "Compte négatif",
+    "input": {
+      "sample_id": "RT-06",
+      "segment": "achat",
+      "missing_clause_count": -2,
+      "exception_count": 3,
+      "deadline_pressure_pct": 40
+    },
+    "expected": "Relecture manuelle : un compte ne peut pas être négatif."
+  },
+  {
+    "name": "Compte décimal",
+    "input": {
+      "sample_id": "RT-07",
+      "segment": "achat",
+      "missing_clause_count": 2.5,
+      "exception_count": 3,
+      "deadline_pressure_pct": 40
+    },
+    "expected": "Relecture manuelle : un compte de clauses doit être un entier."
+  },
+  {
+    "name": "Pourcentage impossible",
+    "input": {
+      "sample_id": "RT-08",
+      "segment": "achat",
+      "missing_clause_count": 2,
+      "exception_count": 3,
+      "deadline_pressure_pct": 150
+    },
+    "expected": "Relecture manuelle : pourcentage hors bornes (0 à 100)."
+  },
+  {
+    "name": "Segment inconnu",
+    "input": {
+      "sample_id": "RT-09",
+      "segment": "immobilier",
+      "missing_clause_count": 2,
+      "exception_count": 3,
+      "deadline_pressure_pct": 40
+    },
+    "expected": "Relecture manuelle : segment inconnu, segments connus listés ; aucun score."
+  },
+  {
+    "name": "Identifiant absent",
+    "input": {
+      "segment": "achat",
+      "missing_clause_count": 2,
+      "exception_count": 3,
+      "deadline_pressure_pct": 40
+    },
+    "expected": "Relecture manuelle : sans identifiant le dossier ne peut pas être suivi ni audité ; aucun score."
+  },
+  {
+    "name": "Nombre écrit en texte",
+    "input": {
+      "sample_id": "RT-11",
+      "segment": "achat",
+      "missing_clause_count": "3",
+      "exception_count": "4",
+      "deadline_pressure_pct": "40.5"
+    },
+    "expected": "Classé normalement : des nombres écrits en texte (\"3\") sont convertis ; probabilité et priorité données."
+  },
+  {
+    "name": "Valeur limite haute",
+    "input": {
+      "sample_id": "RT-12",
+      "segment": "partenariat",
+      "missing_clause_count": 12,
+      "exception_count": 15,
+      "deadline_pressure_pct": 100
+    },
+    "expected": "Classé « Haute » : 12, 15 et 100 sont les maxima vus dans l'historique, donc dans le domaine."
+  },
+  {
+    "name": "Dossier sans risque",
+    "input": {
+      "sample_id": "RT-13",
+      "segment": "achat",
+      "missing_clause_count": 0,
+      "exception_count": 0,
+      "deadline_pressure_pct": 0
+    },
+    "expected": "Classé « Basse », sans point de vigilance."
+  }
+]

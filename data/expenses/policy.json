@@ -1,0 +1,19 @@
+{
+  "name": "Politique de frais de déplacement (fictive)",
+  "version": "2026.1",
+  "meal_cap_per_person": 250.0,
+  "hotel_cap_per_night": {
+    "Casablanca": 1200.0,
+    "Rabat": 1200.0,
+    "Marrakech": 1100.0,
+    "default": 900.0
+  },
+  "taxi_cap_per_day": 300.0,
+  "receipt_required_above": 200.0,
+  "non_reimbursable": [
+    "alcool",
+    "amende",
+    "minibar"
+  ],
+  "submission_deadline_days": 30
+}

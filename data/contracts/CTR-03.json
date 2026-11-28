@@ -1,0 +1,52 @@
+{
+  "contract_id": "CTR-03",
+  "title": "Contrat d'abonnement logiciel (SaaS)",
+  "contract_type": "Services informatiques",
+  "counterparty": "Nuvola Cloud Services SAS",
+  "our_entity": "Société Marocaine de Distribution Démo SA",
+  "annual_value": 840000.0,
+  "start_date": "15/01/2027",
+  "clauses": [
+    {
+      "clause_id": "Art. 1",
+      "title": "Objet et parties",
+      "text": "Le présent contrat est conclu entre Société Marocaine de Distribution Démo SA et Nuvola Cloud Services SAS. Il a pour objet la mise à disposition d'un logiciel de gestion des stocks en ligne. La valeur annuelle estimée est de 840 000 MAD HT."
+    },
+    {
+      "clause_id": "Art. 2",
+      "title": "Durée et reconduction",
+      "text": "Le contrat prend effet le 15/01/2027 pour une durée initiale de 12 mois. Il est ensuite reconduit tacitement par périodes successives de 12 mois, sauf dénonciation dans les conditions de l'article Résiliation."
+    },
+    {
+      "clause_id": "Art. 3",
+      "title": "Prix et conditions de paiement",
+      "text": "Les prix sont fermes pour la durée initiale du contrat. Les factures sont payables à 60 jours à compter de leur date de réception."
+    },
+    {
+      "clause_id": "Art. 4",
+      "title": "Responsabilité",
+      "text": "La responsabilité de chaque partie est limitée aux sommes effectivement versées au cours du dernier mois précédant le fait générateur, sauf faute lourde ou dolosive."
+    },
+    {
+      "clause_id": "Art. 5",
+      "title": "Résiliation",
+      "text": "Chaque partie peut résilier le contrat moyennant un préavis de 60 jours notifié par lettre recommandée avec accusé de réception."
+    },
+    {
+      "clause_id": "Art. 6",
+      "title": "Confidentialité",
+      "text": "Chaque partie garde strictement confidentielles les informations reçues de l'autre partie, pendant le contrat et 3 ans après son terme."
+    },
+    {
+      "clause_id": "Art. 7",
+      "title": "Droit applicable et litiges",
+      "text": "Le contrat est régi par le droit français. Tout litige relève de la compétence des tribunaux de commerce de Paris."
+    }
+  ],
+  "scenario": "Tribunaux étrangers, pas de clause données, responsabilité floue",
+  "ground_truth": [
+    "foreign_jurisdiction",
+    "missing_clause",
+    "unclear_clause"
+  ]
+}

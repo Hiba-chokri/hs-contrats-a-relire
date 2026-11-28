@@ -1,0 +1,57 @@
+{
+  "contract_id": "CTR-02",
+  "title": "Contrat de prestations logistiques",
+  "contract_type": "Prestation de services",
+  "counterparty": "Transports Sahel Express SA",
+  "our_entity": "Société Marocaine de Distribution Démo SA",
+  "annual_value": 3600000.0,
+  "start_date": "01/02/2027",
+  "clauses": [
+    {
+      "clause_id": "Art. 1",
+      "title": "Objet et parties",
+      "text": "Le présent contrat est conclu entre Société Marocaine de Distribution Démo SA et Transports Sahel Express SA. Il a pour objet le transport et la livraison des marchandises entre les entrepôts régionaux. La valeur annuelle estimée est de 3 600 000 MAD HT."
+    },
+    {
+      "clause_id": "Art. 2",
+      "title": "Durée et reconduction",
+      "text": "Le contrat prend effet le 01/02/2027 pour une durée initiale de 12 mois. Il est ensuite reconduit tacitement par périodes successives de 36 mois, sauf dénonciation dans les conditions de l'article Résiliation."
+    },
+    {
+      "clause_id": "Art. 3",
+      "title": "Prix et conditions de paiement",
+      "text": "Les prix sont fermes pour la durée initiale du contrat. Les factures sont payables à 90 jours à compter de leur date de réception."
+    },
+    {
+      "clause_id": "Art. 4",
+      "title": "Responsabilité",
+      "text": "La responsabilité de chaque partie est limitée à 100 % de la valeur annuelle du contrat, sauf faute lourde ou dolosive."
+    },
+    {
+      "clause_id": "Art. 5",
+      "title": "Résiliation",
+      "text": "Chaque partie peut résilier le contrat moyennant un préavis de 6 mois notifié par lettre recommandée avec accusé de réception."
+    },
+    {
+      "clause_id": "Art. 6",
+      "title": "Confidentialité",
+      "text": "Chaque partie garde strictement confidentielles les informations reçues de l'autre partie, pendant le contrat et 3 ans après son terme."
+    },
+    {
+      "clause_id": "Art. 7",
+      "title": "Protection des données personnelles",
+      "text": "Les parties traitent les données à caractère personnel conformément à la loi n° 09-08 et aux délibérations de la CNDP."
+    },
+    {
+      "clause_id": "Art. 8",
+      "title": "Droit applicable et litiges",
+      "text": "Le contrat est régi par le droit marocain. Tout litige relève de la compétence des tribunaux de commerce de Casablanca."
+    }
+  ],
+  "scenario": "Conditions défavorables : paiement, préavis, reconduction",
+  "ground_truth": [
+    "payment_terms_too_long",
+    "notice_too_long",
+    "tacit_renewal_too_long"
+  ]
+}

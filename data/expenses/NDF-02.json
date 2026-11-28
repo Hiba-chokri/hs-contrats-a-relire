@@ -1,0 +1,73 @@
+{
+  "report_id": "NDF-02",
+  "employee": "Omar Benjelloun",
+  "employee_id": "E-3310",
+  "department": "Commercial",
+  "mission": "Salon professionnel — Casablanca",
+  "mission_start": "2026-11-09",
+  "mission_end": "2026-11-11",
+  "submitted": "2026-11-14",
+  "lines": [
+    {
+      "line_id": "L1",
+      "date": "2026-11-09",
+      "category": "carburant",
+      "description": "Plein aller-retour",
+      "amount": 450.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L2",
+      "date": "2026-11-09",
+      "category": "hotel",
+      "description": "Hôtel, 2 nuits",
+      "amount": 2900.0,
+      "attendees": 1,
+      "nights": 2,
+      "city": "Casablanca",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L3",
+      "date": "2026-11-10",
+      "category": "repas",
+      "description": "Dîner client",
+      "amount": 380.0,
+      "attendees": 2,
+      "nights": 0,
+      "city": "",
+      "has_receipt": false
+    },
+    {
+      "line_id": "L4",
+      "date": "2026-11-10",
+      "category": "parking",
+      "description": "Parking du salon",
+      "amount": 80.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L5",
+      "date": "2026-11-11",
+      "category": "repas",
+      "description": "Déjeuner",
+      "amount": 140.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    }
+  ],
+  "declared_total": 3950.0,
+  "scenario": "Hôtel trop cher + justificatif manquant",
+  "ground_truth": [
+    "hotel_over_cap",
+    "missing_receipt"
+  ]
+}

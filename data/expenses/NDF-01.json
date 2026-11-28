@@ -1,0 +1,81 @@
+{
+  "report_id": "NDF-01",
+  "employee": "Yasmine El Amrani",
+  "employee_id": "E-2041",
+  "department": "Achats",
+  "mission": "Audit fournisseur — Marrakech",
+  "mission_start": "2026-11-03",
+  "mission_end": "2026-11-05",
+  "submitted": "2026-11-10",
+  "lines": [
+    {
+      "line_id": "L1",
+      "date": "2026-11-03",
+      "category": "train",
+      "description": "Casablanca → Marrakech",
+      "amount": 210.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L2",
+      "date": "2026-11-03",
+      "category": "taxi",
+      "description": "Gare → hôtel",
+      "amount": 60.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L3",
+      "date": "2026-11-03",
+      "category": "hotel",
+      "description": "Hôtel, 2 nuits",
+      "amount": 2100.0,
+      "attendees": 1,
+      "nights": 2,
+      "city": "Marrakech",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L4",
+      "date": "2026-11-04",
+      "category": "repas",
+      "description": "Déjeuner avec le fournisseur",
+      "amount": 420.0,
+      "attendees": 2,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L5",
+      "date": "2026-11-04",
+      "category": "taxi",
+      "description": "Visite du site",
+      "amount": 150.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L6",
+      "date": "2026-11-05",
+      "category": "train",
+      "description": "Marrakech → Casablanca",
+      "amount": 210.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    }
+  ],
+  "declared_total": 3150.0,
+  "scenario": "Conforme (aucun écart)",
+  "ground_truth": []
+}

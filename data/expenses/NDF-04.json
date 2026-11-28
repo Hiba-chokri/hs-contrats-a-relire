@@ -1,0 +1,85 @@
+{
+  "report_id": "NDF-04",
+  "employee": "Karim Alaoui",
+  "employee_id": "E-4022",
+  "department": "Logistique",
+  "mission": "Inspection entrepôt — Tanger",
+  "mission_start": "2026-11-16",
+  "mission_end": "2026-11-17",
+  "submitted": "2026-11-20",
+  "lines": [
+    {
+      "line_id": "L1",
+      "date": "2026-11-16",
+      "category": "carburant",
+      "description": "Plein aller",
+      "amount": 520.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L2",
+      "date": "2026-11-16",
+      "category": "peage",
+      "description": "Autoroute Casablanca → Tanger",
+      "amount": 140.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L3",
+      "date": "2026-11-16",
+      "category": "hotel",
+      "description": "Hôtel, 1 nuit",
+      "amount": 850.0,
+      "attendees": 1,
+      "nights": 1,
+      "city": "Tanger",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L4",
+      "date": "2026-11-17",
+      "category": "repas",
+      "description": "Déjeuner",
+      "amount": 160.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L5",
+      "date": "2026-11-17",
+      "category": "repas",
+      "description": "Déjeuner",
+      "amount": 160.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L6",
+      "date": "2026-11-19",
+      "category": "repas",
+      "description": "Déjeuner",
+      "amount": 180.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    }
+  ],
+  "declared_total": 2100.0,
+  "scenario": "Doublon + dépense hors mission + total gonflé",
+  "ground_truth": [
+    "duplicate_expense",
+    "outside_mission_dates",
+    "total_mismatch"
+  ]
+}

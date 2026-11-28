@@ -1,0 +1,79 @@
+{
+  "set_id": "02",
+  "scenario": "Surfacturation prix unitaire",
+  "po": {
+    "doc_id": "BC-02",
+    "supplier": "Savonnerie Atlas",
+    "date": "2026-11-02",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "SAVM200",
+        "label": "Savon de Marseille 200g",
+        "qty": 1000.0,
+        "unit_price": 4.2,
+        "amount": 4200.0
+      },
+      {
+        "ref": "SAVL1",
+        "label": "Savon liquide 1L",
+        "qty": 300.0,
+        "unit_price": 18.0,
+        "amount": 5400.0
+      }
+    ]
+  },
+  "delivery_note": {
+    "doc_id": "BL-02",
+    "supplier": "Savonnerie Atlas",
+    "date": "2026-11-09",
+    "po_ref": "BC-02",
+    "items": [
+      {
+        "ref": "SAVM200",
+        "label": "Savon de Marseille 200g",
+        "qty": 1000.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "ref": "SAVL1",
+        "label": "Savon liquide 1L",
+        "qty": 300.0,
+        "unit_price": null,
+        "amount": null
+      }
+    ]
+  },
+  "invoice": {
+    "doc_id": "FAC-02",
+    "supplier": "Savonnerie Atlas",
+    "date": "2026-11-12",
+    "po_ref": "BC-02",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "SAVM200",
+        "label": "Savon de Marseille 200g",
+        "qty": 1000.0,
+        "unit_price": 4.8,
+        "amount": 4800.0
+      },
+      {
+        "ref": "SAVL1",
+        "label": "Savon liquide 1L",
+        "qty": 300.0,
+        "unit_price": 18.0,
+        "amount": 5400.0
+      }
+    ],
+    "subtotal": 10200.0,
+    "tax_rate": 0.2,
+    "total": 12240.0,
+    "due_days": 60
+  },
+  "ground_truth": [
+    "price_mismatch"
+  ],
+  "source_format": "clean"
+}

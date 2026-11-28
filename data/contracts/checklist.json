@@ -1,0 +1,28 @@
+{
+  "name": "Grille de revue des contrats — Juridique (fictive)",
+  "version": "2026.1",
+  "required_topics": [
+    "payment",
+    "termination",
+    "liability",
+    "jurisdiction",
+    "confidentiality",
+    "data_protection"
+  ],
+  "max_payment_days": 60,
+  "max_notice_days": 90,
+  "max_tacit_renewal_months": 12,
+  "min_liability_cap_pct": 100.0,
+  "allowed_courts": [
+    "Casablanca",
+    "Rabat",
+    "Marrakech",
+    "Tanger",
+    "Fès",
+    "Agadir"
+  ],
+  "flag_if_present": [
+    "change_of_control",
+    "exclusivity"
+  ]
+}

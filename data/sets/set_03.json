@@ -1,0 +1,79 @@
+{
+  "set_id": "03",
+  "scenario": "Livraison partielle, facturée en totalité",
+  "po": {
+    "doc_id": "BC-03",
+    "supplier": "Sucrerie Doukkala",
+    "date": "2026-11-02",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "SUCR1",
+        "label": "Sucre granulé 1kg",
+        "qty": 800.0,
+        "unit_price": 7.5,
+        "amount": 6000.0
+      },
+      {
+        "ref": "SUCRM",
+        "label": "Sucre morceaux 1kg",
+        "qty": 200.0,
+        "unit_price": 9.0,
+        "amount": 1800.0
+      }
+    ]
+  },
+  "delivery_note": {
+    "doc_id": "BL-03",
+    "supplier": "Sucrerie Doukkala",
+    "date": "2026-11-09",
+    "po_ref": "BC-03",
+    "items": [
+      {
+        "ref": "SUCR1",
+        "label": "Sucre granulé 1kg",
+        "qty": 740.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "ref": "SUCRM",
+        "label": "Sucre morceaux 1kg",
+        "qty": 200.0,
+        "unit_price": null,
+        "amount": null
+      }
+    ]
+  },
+  "invoice": {
+    "doc_id": "FAC-03",
+    "supplier": "Sucrerie Doukkala",
+    "date": "2026-11-12",
+    "po_ref": "BC-03",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "SUCR1",
+        "label": "Sucre granulé 1kg",
+        "qty": 800.0,
+        "unit_price": 7.5,
+        "amount": 6000.0
+      },
+      {
+        "ref": "SUCRM",
+        "label": "Sucre morceaux 1kg",
+        "qty": 200.0,
+        "unit_price": 9.0,
+        "amount": 1800.0
+      }
+    ],
+    "subtotal": 7800.0,
+    "tax_rate": 0.2,
+    "total": 9360.0,
+    "due_days": 60
+  },
+  "ground_truth": [
+    "overbilling_qty"
+  ],
+  "source_format": "photo"
+}

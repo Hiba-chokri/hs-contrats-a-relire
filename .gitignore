@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+hs_control.db
+.streamlit/secrets.toml
+outputs/
+.rt_check.db
+.ui_check.db
+.migrate_check.db
+.fu_check.db
+.pytest_cache/
+.claude/

@@ -1,0 +1,84 @@
+{
+  "report_id": "NDF-03",
+  "employee": "Nadia Chraibi",
+  "employee_id": "E-1187",
+  "department": "Direction financière",
+  "mission": "Comité filiale — Rabat",
+  "mission_start": "2026-11-12",
+  "mission_end": "2026-11-13",
+  "submitted": "2026-11-18",
+  "lines": [
+    {
+      "line_id": "L1",
+      "date": "2026-11-12",
+      "category": "train",
+      "description": "Casablanca → Rabat",
+      "amount": 95.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L2",
+      "date": "2026-11-12",
+      "category": "repas",
+      "description": "Dîner d'équipe",
+      "amount": 1400.0,
+      "attendees": 4,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L3",
+      "date": "2026-11-12",
+      "category": "alcool",
+      "description": "Vin — dîner d'équipe",
+      "amount": 450.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L4",
+      "date": "2026-11-12",
+      "category": "hotel",
+      "description": "Hôtel, 1 nuit",
+      "amount": 1050.0,
+      "attendees": 1,
+      "nights": 1,
+      "city": "Rabat",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L5",
+      "date": "2026-11-13",
+      "category": "taxi",
+      "description": "Hôtel → siège",
+      "amount": 90.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    },
+    {
+      "line_id": "L6",
+      "date": "2026-11-13",
+      "category": "train",
+      "description": "Rabat → Casablanca",
+      "amount": 95.0,
+      "attendees": 1,
+      "nights": 0,
+      "city": "",
+      "has_receipt": true
+    }
+  ],
+  "declared_total": 3180.0,
+  "scenario": "Repas au-dessus du plafond + alcool",
+  "ground_truth": [
+    "meal_over_cap",
+    "non_reimbursable"
+  ]
+}

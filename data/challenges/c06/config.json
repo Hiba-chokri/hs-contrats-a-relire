@@ -1,0 +1,45 @@
+{
+  "challenge": "06 — Prioriser les contrats à relire",
+  "owner": "Juridique",
+  "placeholder": false,
+  "source": "Données officielles du challenge (hns-contract-review), synthétiques",
+  "id": "sample_id",
+  "date": "observation_date",
+  "label": "target",
+  "positive": "yes",
+  "label_fr": "modification nécessaire après revue",
+  "features": [
+    "missing_clause_count",
+    "exception_count",
+    "deadline_pressure_pct"
+  ],
+  "categorical": [
+    "segment"
+  ],
+  "reasons_fr": {
+    "missing_clause_count": "{v:.0f} clause(s) manquante(s)",
+    "exception_count": "{v:.0f} exception(s)",
+    "deadline_pressure_pct": "échéance pressante ({v:.0f} %)",
+    "segment": "segment {v}"
+  },
+  "baseline_rule": "missing_clause_count >= 9 or exception_count >= 12",
+  "baseline_note": "meilleure règle simple « clauses OU exceptions » trouvée sur l'historique",
+  "files": {
+    "history": "train.csv",
+    "eval_inputs": "evaluation.csv"
+  },
+  "negative": "no",
+  "review_permission": "review:contract",
+  "baseline_fr": "9 clauses manquantes ou plus, ou 12 exceptions ou plus",
+  "features_fr": {
+    "missing_clause_count": "Clauses manquantes",
+    "exception_count": "Exceptions à la grille",
+    "deadline_pressure_pct": "Pression d'échéance",
+    "segment": "Segment"
+  },
+  "segments_fr": {
+    "achat": "Achat",
+    "partenariat": "Partenariat",
+    "prestation": "Prestation"
+  }
+}

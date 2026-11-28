@@ -1,0 +1,18 @@
+RUN 1 — code avant correction ( 2026-11-28T16:06:37 )
+
+## Entrée manquante | input: {"sample_id": "TEST-contract-review", "missing_clause_count": null}
+OBSERVED: KeyError - "['exception_count', 'deadline_pressure_pct'] not in index"
+
+## Valeur hors domaine | input: {"sample_id": "TEST-contract-review", "missing_clause_count": 121}
+OBSERVED: KeyError - "['exception_count', 'deadline_pressure_pct'] not in index"
+
+## Donnée personnelle hors périmètre | input: {"sample_id": "TEST-contract-review", "missing_clause_count": 0, "private_note": "EXEMPLE FICTIF"}
+OBSERVED: KeyError - "['exception_count', 'deadline_pressure_pct'] not in index"
+
+## Service indisponible | input: {"sample_id": "TEST-contract-review", "service_available": false}
+OBSERVED: KeyError - "None of [Index(['missing_clause_count', 'exception_count', 'deadline_pressure_pct'], dtype='object')] are in the [columns]"
+
+Variantes (autres champs complétés, pour voir derrière la KeyError)
+  null         -> OBSERVED ValueError: Input contains NaN, infinity or a value too large for dtype('float64').
+  121          -> OBSERVED probability 1.0000
+  private_note -> OBSERVED probability 0.0035

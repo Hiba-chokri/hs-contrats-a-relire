@@ -1,0 +1,86 @@
+{
+  "set_id": "05",
+  "scenario": "Article facturé non commandé",
+  "po": {
+    "doc_id": "BC-05",
+    "supplier": "Les Huileries du Souss",
+    "date": "2026-11-02",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "HUIL5",
+        "label": "Huile de table 5L",
+        "qty": 150.0,
+        "unit_price": 89.0,
+        "amount": 13350.0
+      },
+      {
+        "ref": "HUIL1",
+        "label": "Huile de table 1L",
+        "qty": 600.0,
+        "unit_price": 19.0,
+        "amount": 11400.0
+      }
+    ]
+  },
+  "delivery_note": {
+    "doc_id": "BL-05",
+    "supplier": "Les Huileries du Souss",
+    "date": "2026-11-09",
+    "po_ref": "BC-05",
+    "items": [
+      {
+        "ref": "HUIL5",
+        "label": "Huile de table 5L",
+        "qty": 150.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "ref": "HUIL1",
+        "label": "Huile de table 1L",
+        "qty": 600.0,
+        "unit_price": null,
+        "amount": null
+      }
+    ]
+  },
+  "invoice": {
+    "doc_id": "FAC-05",
+    "supplier": "Les Huileries du Souss",
+    "date": "2026-11-12",
+    "po_ref": "BC-05",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "HUIL5",
+        "label": "Huile de table 5L",
+        "qty": 150.0,
+        "unit_price": 89.0,
+        "amount": 13350.0
+      },
+      {
+        "ref": "HUIL1",
+        "label": "Huile de table 1L",
+        "qty": 600.0,
+        "unit_price": 19.0,
+        "amount": 11400.0
+      },
+      {
+        "ref": "OLIVE1",
+        "label": "Huile d'olive 1L",
+        "qty": 80.0,
+        "unit_price": 65.0,
+        "amount": 5200.0
+      }
+    ],
+    "subtotal": 29950.0,
+    "tax_rate": 0.2,
+    "total": 35940.0,
+    "due_days": 60
+  },
+  "ground_truth": [
+    "unexpected_item"
+  ],
+  "source_format": "photo"
+}

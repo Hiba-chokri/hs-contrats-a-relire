@@ -1,0 +1,58 @@
+{
+  "contract_id": "CTR-04",
+  "title": "Contrat de distribution — société cible",
+  "contract_type": "Distribution",
+  "counterparty": "Oasis Boissons SARL",
+  "our_entity": "Société Marocaine de Distribution Démo SA",
+  "annual_value": 5000000.0,
+  "start_date": "01/03/2027",
+  "clauses": [
+    {
+      "clause_id": "Art. 1",
+      "title": "Objet et parties",
+      "text": "Le présent contrat est conclu entre Société Marocaine de Distribution Démo SA et Oasis Boissons SARL. Il a pour objet l'achat pour revente des boissons du Fournisseur dans le réseau de la Société. La valeur annuelle estimée est de 5 000 000 MAD HT. La Société s'engage à s'approvisionner en exclusivité auprès du Fournisseur pour l'ensemble des produits visés."
+    },
+    {
+      "clause_id": "Art. 2",
+      "title": "Durée et reconduction",
+      "text": "Le contrat prend effet le 01/03/2027 pour une durée initiale de 12 mois. Il est ensuite reconduit tacitement par périodes successives de 12 mois, sauf dénonciation dans les conditions de l'article Résiliation."
+    },
+    {
+      "clause_id": "Art. 3",
+      "title": "Prix et conditions de paiement",
+      "text": "Les prix sont fermes pour la durée initiale du contrat. Les factures sont payables à 60 jours à compter de leur date de réception."
+    },
+    {
+      "clause_id": "Art. 4",
+      "title": "Pénalités de retard",
+      "text": "En cas de retard de livraison, le Fournisseur est redevable de pénalités égales à 1 % du montant de la commande par semaine de retard, plafonnées à 10 %."
+    },
+    {
+      "clause_id": "Art. 5",
+      "title": "Responsabilité",
+      "text": "La responsabilité de chaque partie est limitée à 20 % de la valeur annuelle du contrat, sauf faute lourde ou dolosive."
+    },
+    {
+      "clause_id": "Art. 6",
+      "title": "Résiliation",
+      "text": "Chaque partie peut résilier le contrat moyennant un préavis de 60 jours notifié par lettre recommandée avec accusé de réception. Le Fournisseur peut en outre résilier le contrat de plein droit, sans indemnité, en cas de changement de contrôle de la Société."
+    },
+    {
+      "clause_id": "Art. 7",
+      "title": "Protection des données personnelles",
+      "text": "Les parties traitent les données à caractère personnel conformément à la loi n° 09-08 et aux délibérations de la CNDP."
+    },
+    {
+      "clause_id": "Art. 8",
+      "title": "Droit applicable et litiges",
+      "text": "Le contrat est régi par le droit marocain. Tout litige relève de la compétence des tribunaux de commerce de Casablanca."
+    }
+  ],
+  "scenario": "Revue d'acquisition : changement de contrôle, exclusivité, responsabilité faible, pas de confidentialité",
+  "ground_truth": [
+    "change_of_control",
+    "exclusivity",
+    "liability_cap_too_low",
+    "missing_clause"
+  ]
+}

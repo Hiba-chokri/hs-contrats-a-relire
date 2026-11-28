@@ -1,0 +1,98 @@
+{
+  "set_id": "01",
+  "scenario": "Conforme (aucun écart)",
+  "po": {
+    "doc_id": "BC-01",
+    "supplier": "Les Huileries du Souss",
+    "date": "2026-11-02",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "HUIL5",
+        "label": "Huile de table 5L",
+        "qty": 120.0,
+        "unit_price": 89.0,
+        "amount": 10680.0
+      },
+      {
+        "ref": "SUCR1",
+        "label": "Sucre granulé 1kg",
+        "qty": 500.0,
+        "unit_price": 7.5,
+        "amount": 3750.0
+      },
+      {
+        "ref": "FARN50",
+        "label": "Farine de blé 50kg",
+        "qty": 40.0,
+        "unit_price": 310.0,
+        "amount": 12400.0
+      }
+    ]
+  },
+  "delivery_note": {
+    "doc_id": "BL-01",
+    "supplier": "Les Huileries du Souss",
+    "date": "2026-11-09",
+    "po_ref": "BC-01",
+    "items": [
+      {
+        "ref": "HUIL5",
+        "label": "Huile de table 5L",
+        "qty": 120.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "ref": "SUCR1",
+        "label": "Sucre granulé 1kg",
+        "qty": 500.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "ref": "FARN50",
+        "label": "Farine de blé 50kg",
+        "qty": 40.0,
+        "unit_price": null,
+        "amount": null
+      }
+    ]
+  },
+  "invoice": {
+    "doc_id": "FAC-01",
+    "supplier": "Les Huileries du Souss",
+    "date": "2026-11-12",
+    "po_ref": "BC-01",
+    "currency": "MAD",
+    "items": [
+      {
+        "ref": "HUIL5",
+        "label": "Huile de table 5L",
+        "qty": 120.0,
+        "unit_price": 89.0,
+        "amount": 10680.0
+      },
+      {
+        "ref": "SUCR1",
+        "label": "Sucre granulé 1kg",
+        "qty": 500.0,
+        "unit_price": 7.5,
+        "amount": 3750.0
+      },
+      {
+        "ref": "FARN50",
+        "label": "Farine de blé 50kg",
+        "qty": 40.0,
+        "unit_price": 310.0,
+        "amount": 12400.0
+      }
+    ],
+    "subtotal": 26830.0,
+    "tax_rate": 0.2,
+    "total": 32196.0,
+    "due_days": 60
+  },
+  "ground_truth": [],
+  "source_format": "clean"
+}

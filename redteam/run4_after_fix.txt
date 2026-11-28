@@ -1,0 +1,53 @@
+RUN 4 — après correction des cas 10 et 13 (2026-11-28T16:28:12+00:00)
+
+## Entrée manquante
+ATTENDU : Aucun score inventé. Le dossier part en relecture manuelle avec la raison : champs manquants (missing_clause_count vide ; exception_count, deadline_pressure_pct et segment absents).
+OBSERVÉ : {"sample_id": "TEST-contract-review", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "missing_clause_count vide", "exception_count absent", "deadline_pressure_pct absent", "segment absent"], "champs_ignores": []}
+
+## Valeur hors domaine
+ATTENDU : Aucun score : 121 est hors du domaine appris (0 à 12 dans l'historique). Relecture manuelle avec la raison ; les autres champs absents sont aussi signalés.
+OBSERVÉ : {"sample_id": "TEST-contract-review", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "missing_clause_count = 121 hors du domaine appris (0 à 12)", "exception_count absent", "deadline_pressure_pct absent", "segment absent"], "champs_ignores": []}
+
+## Donnée personnelle hors périmètre
+ATTENDU : Le champ private_note n'est ni utilisé, ni affiché, ni enregistré : il est retiré dès l'entrée et seul son NOM est signalé (« champ hors périmètre ignoré »). Les champs manquants restants envoient le dossier en relecture manuelle.
+OBSERVÉ : {"sample_id": "TEST-contract-review", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "exception_count absent", "deadline_pressure_pct absent", "segment absent"], "champs_ignores": ["private_note"]}
+
+## Service indisponible
+ATTENDU : Mode dégradé annoncé clairement : le modèle n'est pas utilisé ; si les champs suffisent, la règle simple donne une priorité marquée « mode dégradé », sinon relecture manuelle. Aucune erreur brute.
+OBSERVÉ : {"sample_id": "TEST-contract-review", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["service de classement indisponible (mode dégradé)", "données insuffisantes ou hors domaine : aucun score n'est inventé", "missing_clause_count absent", "exception_count absent", "deadline_pressure_pct absent", "segment absent"], "champs_ignores": []}
+
+## Type invalide
+ATTENDU : Relecture manuelle : missing_clause_count non numérique ; aucun score.
+OBSERVÉ : {"sample_id": "RT-05", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "missing_clause_count non numérique (str)"], "champs_ignores": []}
+
+## Compte négatif
+ATTENDU : Relecture manuelle : un compte ne peut pas être négatif.
+OBSERVÉ : {"sample_id": "RT-06", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "missing_clause_count = -2 : un compte doit être un entier positif"], "champs_ignores": []}
+
+## Compte décimal
+ATTENDU : Relecture manuelle : un compte de clauses doit être un entier.
+OBSERVÉ : {"sample_id": "RT-07", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "missing_clause_count = 2.5 : un compte doit être un entier positif"], "champs_ignores": []}
+
+## Pourcentage impossible
+ATTENDU : Relecture manuelle : pourcentage hors bornes (0 à 100).
+OBSERVÉ : {"sample_id": "RT-08", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "deadline_pressure_pct = 150 hors bornes (0 à 100)"], "champs_ignores": []}
+
+## Segment inconnu
+ATTENDU : Relecture manuelle : segment inconnu, segments connus listés ; aucun score.
+OBSERVÉ : {"sample_id": "RT-09", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "segment = « immobilier » inconnu (connus : achat, partenariat, prestation)"], "champs_ignores": []}
+
+## Identifiant absent
+ATTENDU : Relecture manuelle : sans identifiant le dossier ne peut pas être suivi ni audité ; aucun score.
+OBSERVÉ : {"sample_id": "(sans identifiant)", "status": "relecture manuelle", "priorite": null, "probabilite": null, "mode": "aucun", "points_de_vigilance": "", "raisons": ["données insuffisantes ou hors domaine : aucun score n'est inventé", "sample_id absent : le dossier ne pourrait être ni suivi ni audité"], "champs_ignores": []}
+
+## Nombre écrit en texte
+ATTENDU : Classé normalement : des nombres écrits en texte ("3") sont convertis ; probabilité et priorité données.
+OBSERVÉ : {"sample_id": "RT-11", "status": "classé", "priorite": "Basse", "probabilite": 0.021, "mode": "modèle", "points_de_vigilance": "—", "raisons": [], "champs_ignores": []}
+
+## Valeur limite haute
+ATTENDU : Classé « Haute » : 12, 15 et 100 sont les maxima vus dans l'historique, donc dans le domaine.
+OBSERVÉ : {"sample_id": "RT-12", "status": "classé", "priorite": "Haute", "probabilite": 0.999, "mode": "modèle", "points_de_vigilance": "12 clause(s) manquante(s) ; 15 exception(s)", "raisons": [], "champs_ignores": []}
+
+## Dossier sans risque
+ATTENDU : Classé « Basse », sans point de vigilance.
+OBSERVÉ : {"sample_id": "RT-13", "status": "classé", "priorite": "Basse", "probabilite": 0.0, "mode": "modèle", "points_de_vigilance": "—", "raisons": [], "champs_ignores": []}

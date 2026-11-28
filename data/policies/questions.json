@@ -1,0 +1,92 @@
+{
+  "_note": "Questions de test étiquetées : section attendue, ou null si l'assistant doit refuser. La prime est confidentielle : seule la RH doit obtenir une réponse.",
+  "questions": [
+    {
+      "question": "Combien de jours de congés par an ?",
+      "expected": "Congés annuels"
+    },
+    {
+      "question": "Comment demander des vacances ?",
+      "expected": "Demande de congé"
+    },
+    {
+      "question": "Je suis malade, que dois-je faire ?",
+      "expected": "Absence pour maladie"
+    },
+    {
+      "question": "Combien de jours de télétravail par semaine ?",
+      "expected": "Télétravail"
+    },
+    {
+      "question": "Quelle longueur pour un mot de passe ?",
+      "expected": "Mots de passe"
+    },
+    {
+      "question": "J'ai reçu un mail de phishing",
+      "expected": "Hameçonnage et incidents"
+    },
+    {
+      "question": "On m'a volé mon ordinateur portable",
+      "expected": "Hameçonnage et incidents"
+    },
+    {
+      "question": "Comment installer un logiciel ?",
+      "expected": "Logiciels et matériel"
+    },
+    {
+      "question": "Qui peut signer un contrat de 500 000 MAD ?",
+      "expected": "Qui peut signer"
+    },
+    {
+      "question": "Faut-il un NDA avec une société cible ?",
+      "expected": "Accord de confidentialité"
+    },
+    {
+      "question": "Combien de temps garde-t-on un contrat signé ?",
+      "expected": "Archivage des contrats"
+    },
+    {
+      "question": "Combien de devis pour un achat de 80 000 MAD ?",
+      "expected": "Mise en concurrence"
+    },
+    {
+      "question": "Quels documents pour référencer un nouveau fournisseur ?",
+      "expected": "Nouveau fournisseur"
+    },
+    {
+      "question": "Dans quel délai paie-t-on les fournisseurs ?",
+      "expected": "Délais de paiement"
+    },
+    {
+      "question": "Quel est le plafond pour un restaurant ?",
+      "expected": "Repas"
+    },
+    {
+      "question": "Combien pour une nuit d'hôtel à Marrakech ?",
+      "expected": "Hôtel"
+    },
+    {
+      "question": "Jusqu'à quand déposer ma note de frais ?",
+      "expected": "Justificatifs et délai"
+    },
+    {
+      "question": "Quel est le pourcentage de la prime annuelle ?",
+      "expected": {
+        "rh": "Prime sur objectifs",
+        "other": null
+      }
+    },
+    {
+      "question": "Quelle est la météo demain à Casablanca ?",
+      "expected": null
+    },
+    {
+      "question": "Comment réserver une salle de réunion ?",
+      "expected": null
+    },
+    {
+      "question": "Quel est le menu de la cantine ?",
+      "expected": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "_note": "Comptes FICTIFS de la démo. Aucun mot de passe : la démo se fait sans connexion (choix de l'utilisateur dans la barre latérale). En production, l'identité vient de l'authentification de l'entreprise.",
+  "users": [
+    {
+      "username": "amina",
+      "display_name": "Amina Bennani",
+      "role": "finance"
+    },
+    {
+      "username": "rachid",
+      "display_name": "Rachid Tazi",
+      "role": "rh"
+    },
+    {
+      "username": "youssef",
+      "display_name": "Youssef Kettani",
+      "role": "juridique"
+    },
+    {
+      "username": "salma",
+      "display_name": "Salma Idrissi",
+      "role": "auditor"
+    },
+    {
+      "username": "admin",
+      "display_name": "Admin des accès",
+      "role": "admin"
+    }
+  ]
+}
