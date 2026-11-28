@@ -79,3 +79,23 @@ def test_disabled_account_loses_rights_immediately():
     amina = user("amina")
     auth.set_active(user("admin"), "amina", False)
     assert not auth.can(amina, "review:supplier_invoice")   # stale session too
+
+
+def test_seeding_twice_concurrently_does_not_crash(tmp_path, monkeypatch):
+    """Two first visits at once on the hosted app both tried to create the
+    demo accounts (IntegrityError). Seeding must be idempotent."""
+    import threading
+    monkeypatch.setenv("HS_DB_PATH", str(tmp_path / "fresh.db"))
+    store.init_db()
+    errors = []
+
+    def go():
+        try:
+            auth.seed_demo_users()
+        except Exception as e:          # noqa: BLE001
+            errors.append(e)
+    ts = [threading.Thread(target=go) for _ in range(4)]
+    [t.start() for t in ts]
+    [t.join() for t in ts]
+    assert not errors
+    assert len(auth.list_users()) == len(json.loads(auth.DEMO_USERS_FILE.read_text())["users"])

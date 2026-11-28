@@ -24,6 +24,7 @@ import hashlib
 import hmac
 import json
 import secrets
+import sqlite3
 from pathlib import Path
 from typing import Optional
 
@@ -242,9 +243,18 @@ def seed_demo_users(path=None, passwords: Optional[dict] = None) -> int:
                  if u["username"] not in have]
         if not users:
             return 0
+        created = []
         for u in users:
             pw = (passwords or {}).get(u["username"]) or secrets.token_urlsafe(18)
-            _create(conn, u["username"], u["display_name"], u["role"], pw)
+            try:
+                _create(conn, u["username"], u["display_name"], u["role"], pw)
+                created.append(u)
+            except sqlite3.IntegrityError:
+                # Two first visits at the same moment: the other one created it.
+                pass
+        users = created
+        if not users:
+            return 0
         store._audit(conn, "system", "users.seed", None, None,
                      {"users": [u["username"] for u in users]})
     return len(users)
